@@ -7,7 +7,7 @@
 %=================================================================================
 
 % read image inside varable img
-img = imread('dark.png');
+img = imread('../dark.png');
 
 % print pixel at index row 7, colmun 8
 img(7,8)
