@@ -34,6 +34,3 @@ A = [0 0 0 0 0;
 0 0 0 0 0];
 4-connected = 2 objects
 8-connected = 1 object
-
-Images that ship with MATLAB itself:
-cameraman.tif, coins.png, pout.tif, moon.tif, rice.png, text.png
